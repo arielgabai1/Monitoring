@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Course archives
+*.zip
+
+# Editor
+.vscode/
+.idea/
+.claude/

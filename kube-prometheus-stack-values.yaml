@@ -1,0 +1,25 @@
+prometheus:
+  prometheusSpec:
+    # Allow discovery of all ServiceMonitors
+    podMonitorSelectorNilUsesHelmValues: false
+    serviceMonitorSelectorNilUsesHelmValues: false
+    serviceMonitorNamespaceSelector: {}
+    podMonitorNamespaceSelector: {}
+    
+    # Keep metrics for 7 days
+    retention: 7d
+    
+  ingress:
+    enabled: true
+    ingressClassName: nginx
+    hosts:
+      - prometheus
+
+grafana:
+  adminPassword: "password1" 
+  
+  ingress:
+    enabled: true
+    ingressClassName: nginx
+    hosts:
+      - grafana
